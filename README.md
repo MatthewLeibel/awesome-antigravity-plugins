@@ -149,6 +149,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Context Dock](https://github.com/gjellerup1857/antigravity-context-dock)** — Zero-dependency MCP App scoring conversation health from local `transcript.jsonl` with a customizable color-coded Turn Minimap, 0-token chat alerts, bloat culprit diagnostics, and one-click `target:new` Smart Handoff (`/handoff`). `Cross-Platform · MCP App + Skills + Hooks`
 - 🟢 **[Antigravity Token Autopsy](https://github.com/tbpfs/antigravity-token-autopsy)** — Zero-dependency offline Python MCP App and diagnostic skill auditing local logs for 4 weekly quota drain culprits, Effort Tier spend, and generating secret-redacted Smart Handoff prompts. `Cross-Platform · MCP App + Skill`
 - 🟢 **[AGY Relay](https://github.com/QuasarForge-boy/agy-relay)** — Zero-dependency MCP App (`aux_pane`/`global`) and CLI auditing KV-Cache cold breaks (5-way attribution), 3-layer latency waterfalls, 20K customization budgets with 64-char MCP checks, and 0-LLM redacted `target:new` handoffs. `Cross-Platform · MCP App + CLI`
+- 🟢 **[Token Maxxing](https://github.com/ghostLLC/token-maxxing)** — Local-first MCP App dashboard tracking 0-token 5h/weekly/monthly quotas across Antigravity, Codex, Claude Code, and Kimi, with a 3-mode heatmap, API-equivalent cost donuts, and an optional quota-aware CLI dispatch skill. `Cross-Platform · MCP App + Skill`
 
 ### Auxiliary Pane Sidecars & Telemetry Dashboards
 

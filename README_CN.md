@@ -219,6 +219,7 @@
 - 🟢 **[TokenOps](https://github.com/theagentplane/tokenops/tree/main/integrations/antigravity)**（[源码仓库](https://github.com/theagentplane/tokenops)） — 本地诊断插件：读取 agy、App 与 IDE 的会话记录，按 token 消耗列出排名靠前的提示、原因与改进方法，无需调用模型；可选省流 Hooks 在缓存过期后的首条消息前提醒，并支持花费上限。`Cross-Platform · Hooks + Skills`
 - 🟢 **[memhole](https://github.com/nanafy/memhole)** — 本地 SQLite 跨 Agent 记忆插件（`Apache-2.0`），以 EmbeddingGemma + FTS5 检索 Antigravity、Claude Code、Codex 等原始对话（LongMemEval-S 97.4%），零 API Key，含 `mem ✓` 状态栏。`MCP + Hooks + Skills + Statusline`
 - 🟡 **[Found Issues](https://github.com/AltDoug/found-issues)** — 把 Agent 发现但未处理的 Bug 记入仓库中的一份 Markdown 清单，并在后续 `agy` 会话中提醒；清单与 Claude Code、Codex 共用，后两者可据此修复。含预编译 Rust CLI（`MIT`）。`Cross-Platform · Hook + Skills + CLI`
+- 🔵 **[RAMen](https://github.com/MatthewLeibel/ramen-mcp)** — 通过远程 MCP 服务器让 Antigravity、Gemini CLI、Claude、ChatGPT 与 Cursor 共用一份带日期的记忆，长对话可保存后在另一应用中继续。插件 `MIT` 开源，托管服务闭源，需免费密钥。`Cross-Platform · MCP + Skill`
 
 ### 规范驱动工程流、Swarm 编排与深度研究
 

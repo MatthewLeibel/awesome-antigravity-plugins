@@ -464,6 +464,7 @@
 - 🟢 **[UI Audit Board (`ui-audit-board`)](https://audit.isdou.dev/)**（[源码仓库](https://github.com/isdou/ui-audit-board)） — 零依赖 Python 3 离线交互审阅画布与 Agent Skill，支持截图打点标号、修前/参照/方案/修后四维对照、JSON 决策回传与实拍验收门禁。`Cross-Platform · SKILL.md + Offline HTML`
 - 🟢 **[Haqi](https://github.com/Aono255/agy-haqi)** — 零依赖 Python 3 反顺从插件，支持跨会话常驻「棘背龙形态」、句首 `老吴`/`内个`/`hiss`/`spino` 单次触发与去偏匿名盲审子代理，专用于架构与主观设计方案评审。`Cross-Platform · Hook + Rule + Skill`
 - 🟢 **[Wondel.ai Skills](https://github.com/wondelai/skills)** — 10 个 MIT 开源插件，共 67 个 `SKILL.md` 技能，把知名商业、设计和工程书籍的方法用到你自己的产品上；不含脚本、Hook 或 MCP 服务器。`跨平台 · 10 Plugins + 67 Skills`
+- 🟢 **[Antigravity Skill Manager](https://github.com/Tom1-4/antigravity-skill-manager)** — 零依赖 Node.js MCP App 插件，支持逐个切换用户 `SKILL.md` 的 `disable-model-invocation` 开关、自动去重符号链接与目录联接、检测并清理失效链接及预览正文，自动跟随亮/暗主题。`跨平台 · MCP App`
 
 ---
 

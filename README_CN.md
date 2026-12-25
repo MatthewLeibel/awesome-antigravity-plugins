@@ -324,6 +324,7 @@
 - 🟢 **[Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat)** — 零依赖 MIT 多智能体协作与本地 `stdio` MCP 服务，连接 Claude Code、OpenAI Codex、GitHub Copilot CLI、Gemini CLI、Ollama 与 API 密钥（OpenRouter、DeepSeek、Groq），支持只读交叉审查与并行对比。`MCP + Skill + Rules`
 - 🟢 **[Claude Code Compatibility (`antigravity-cc-compat`)](https://github.com/hokanosekai/antigravity-cc-compat)** — 通过原生生命周期钩子自动发现并注入 Claude Code 项目指令（`CLAUDE.md`、`CLAUDE.local.md`、`.claude/CLAUDE.md` 及路径匹配规则 `.claude/rules/`）到 Antigravity 会话中。`Cross-Platform · Hooks + Skill + Rules`
 - 🟢 **[Codeck (`codeck`)](https://codeck.isdou.dev/)**（[源码仓库](https://github.com/isdou/codeck)） — Codex 优先的多模型编排与上下文接力 MCP 服务及技能，按需显式调用 Gemini、Claude、Kimi、Grok 与 Antigravity，内置本地 SQLite 归档与长任务接力。`Cross-Platform · MCP + Skill + CLI`
+- 🟢 **[Codex Pair (`codex-pair`)](https://github.com/kks2385/antigravity-codex-pair)** — 零依赖的 Antigravity 与本机 OpenAI Codex（`app-server`）双向桥接插件，内置 `Codex Live` 实时侧栏、隔离 Git 草稿差异审阅、原生代码审查、桌面端线程直达与双语 MCP App 控制台。`Aux Pane Sidecar + MCP App + Skills + Rules`
 
 ### ACP / MCP 服务端与外部宿主接入
 

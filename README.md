@@ -324,6 +324,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat)** — Zero-dependency MIT multi-agent workflow & `stdio` MCP server bridging local Claude Code, OpenAI Codex, GitHub Copilot CLI, Gemini CLI, Ollama & API keys (OpenRouter, DeepSeek, Groq) for read-only cross-review & comparison. `MCP + Skill + Rules`
 - 🟢 **[Claude Code Compatibility (`antigravity-cc-compat`)](https://github.com/hokanosekai/antigravity-cc-compat)** — Automatically discovers and injects Claude Code project instructions (`CLAUDE.md`, `CLAUDE.local.md`, `.claude/CLAUDE.md`, and path-gated `.claude/rules/` Markdown files) into Antigravity sessions via native lifecycle hooks. `Cross-Platform · Hooks + Skill + Rules`
 - 🟢 **[Codeck (`codeck`)](https://codeck.isdou.dev/)** ([Repo](https://github.com/isdou/codeck)) — Codex-first multi-model orchestration & context handoff MCP server + skill for explicitly delegating tasks to Gemini, Claude, Kimi, Grok & Antigravity with a local SQLite archive and resumable runs. `Cross-Platform · MCP + Skill + CLI`
+- 🟢 **[Codex Pair (`codex-pair`)](https://github.com/kks2385/antigravity-codex-pair)** — Zero-dependency bidirectional bridge between Antigravity and local OpenAI Codex (`app-server`) with a `Codex Live` sidecar, isolated Git drafts, code review, Desktop deep links, and a bilingual MCP App console. `Aux Pane Sidecar + MCP App + Skills + Rules`
 
 ### ACP / MCP Servers & External Harness Providers
 

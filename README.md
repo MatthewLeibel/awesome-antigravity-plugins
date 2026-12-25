@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Awesome Antigravity Plugins — Google Antigravity Sidecars, MCP Apps, HUDs, CLI Statuslines & Skills" />
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/curated-340%2B%20plugins-f16b36.svg)](#contents)
+[![Plugins Curated](https://img.shields.io/badge/curated-360%2B%20plugins-f16b36.svg)](#contents)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-f59e0b.svg)](./LICENSE)
 
@@ -355,6 +355,8 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Sophon MCP (`sophon-pdf-audit`)](https://github.com/Sophon-LLC/sophon-mcp)** — Zero-dependency `MIT` plugin (`plugin.json`), `SKILL.md` (`pdf-redaction-audit`), and read-only local `stdio`/HTTP MCP (`v1.0.7` Official MCP Registry) auditing PDFs offline for fake redactions, DocInfo/XMP metadata & `%%EOF` leaks with SARIF 2.1.0 output. `Local MCP + Skill`
 - 🔵 **[MartLLM](https://martllm.com/docs/mcp)** ([Repo](https://github.com/AL-Global-Org/martllm)) — MIT-licensed remote MCP server and `SKILL.md` for image, video, music and speech models, where `quote` prices a call first and `max_cost` refuses one over budget. Prepaid, no free tier. `Remote MCP + Skill + Paid`
 - 🔵 **[XO English MCP (`xoenglish-mcp`)](https://www.xoenglish.com/)** ([Repo](https://github.com/xoenglish/xoenglish-mcp)) — Zero-dependency `MIT` `stdio` MCP (`npx -y xoenglish-mcp`, Official Registry) & Antigravity `SKILL.md` searching 4.84M timestamped TV, film, TED & book lines with 4-register ratios and slot matching. `Cross-Platform · MCP + Skill`
+- 🔵 **[Synter (`synter`)](https://github.com/Synter-Media-AI/antigravity-plugin)** — MIT plugin with 170 paid-media skills and OAuth 2.1 Streamable HTTP MCP (`https://mcp.synterai.com`) across 30+ ad platforms, GA4, Search Console, PostHog, Mixpanel, and CRMs with paused-by-default approval gates. `Remote MCP + Skills + Rules`
+- 🔵 **[Synter Marketing Analytics (`synter-analytics`)](https://github.com/Synter-Media-AI/synter-analytics-antigravity-plugin)** — Strictly read-only MIT plugin (`tools:read`) with 14 skills and OAuth 2.1 MCP (`https://mcp.synterai.com/mcp/directory`) for cross-channel ROAS, pixel/CAPI audits, wasted spend, GA4, CRMs, and AI visibility. `Remote MCP + Skills + Rules`
 
 ---
 

@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Awesome Antigravity Plugins — Google Antigravity Sidecars, MCP Apps, HUDs, CLI Statuslines & Skills" />
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/curated-320%2B%20plugins-f16b36.svg)](#contents)
+[![Plugins Curated](https://img.shields.io/badge/curated-340%2B%20plugins-f16b36.svg)](#contents)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-f59e0b.svg)](./LICENSE)
 
@@ -105,6 +105,8 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[EazyReader for Antigravity](https://github.com/Chiadok/eazyreader-antigravity-plugin)** — Connects Antigravity to the hosted EazyReader MCP server (Streamable HTTP, no sign-in) with three read-only tools and a `/read-in-eazyreader` skill, so the agent can show Markdown it wrote in a clean reading view or make an Open in EazyReader link. `MCP + Skill`
 - 🔵 **[Antigravity SSH Ops (`ssh-ops`)](https://github.com/uigo624/antigravity-ssh-ops)** — SSH & SFTP sidebar workbench MCP App with multi-server sessions, multi-tab xterm.js PTY terminals, SFTP file browser & inline editor, drag-and-drop folder transfers, `~/.ssh/config` discovery, ProxyJump bastions, and RemoteForward tunnels. `Cross-Platform · MCP App + MCP + Skill`
 - 🟢 **[Workspace Hub (`workspace-hub`)](https://github.com/ruting2819/workspace-hub)** — Local-first MCP App dashboard for multi-project focus flow trees, timeline swimlanes, 3-track catch-up subway maps, token treemaps, and cross-project file box, with an auto-title `SessionStart` hook (file reveal & break popup are Windows-only). `Cross-Platform · MCP App + MCP + Hooks`
+- 🟢 **[Chat to Image (`chat-share-image`)](https://github.com/anbs01/antigravity-chat-share-image)** — Exports local Antigravity conversations into 750px Retina dark/light image cards with syntax highlighting, 4,000px multi-card slicing, clipboard copy, and offline zero-token rendering. `Cross-Platform · Aux Pane Sidecar`
+- 🟢 **[Daily Work Summary](https://github.com/shaojiuli/antigravity-daily-work-summary)** — Incremental daily, brief, weekly, and monthly work summary sidecar and browser timeline with late-night logical-day splitting, startup missed-run catch-up, inline editing, bilingual UI, and JSON/Markdown export. `Cross-Platform · Aux Pane Sidecar + Skill`
 
 ### Interface Suites & Step Experience
 
@@ -147,6 +149,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Context Dock](https://github.com/gjellerup1857/antigravity-context-dock)** — Zero-dependency MCP App scoring conversation health from local `transcript.jsonl` with a customizable color-coded Turn Minimap, 0-token chat alerts, bloat culprit diagnostics, and one-click `target:new` Smart Handoff (`/handoff`). `Cross-Platform · MCP App + Skills + Hooks`
 - 🟢 **[Antigravity Token Autopsy](https://github.com/tbpfs/antigravity-token-autopsy)** — Zero-dependency offline Python MCP App and diagnostic skill auditing local logs for 4 weekly quota drain culprits, Effort Tier spend, and generating secret-redacted Smart Handoff prompts. `Cross-Platform · MCP App + Skill`
 - 🟢 **[AGY Relay](https://github.com/QuasarForge-boy/agy-relay)** — Zero-dependency MCP App (`aux_pane`/`global`) and CLI auditing KV-Cache cold breaks (5-way attribution), 3-layer latency waterfalls, 20K customization budgets with 64-char MCP checks, and 0-LLM redacted `target:new` handoffs. `Cross-Platform · MCP App + CLI`
+- 🟢 **[Token Maxxing](https://github.com/ghostLLC/token-maxxing)** — Local-first MCP App dashboard tracking 0-token 5h/weekly/monthly quotas across Antigravity, Codex, Claude Code, and Kimi, with a 3-mode heatmap, API-equivalent cost donuts, and an optional quota-aware CLI dispatch skill. `Cross-Platform · MCP App + Skill`
 
 ### Auxiliary Pane Sidecars & Telemetry Dashboards
 
@@ -214,6 +217,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Antigravity Rail](https://github.com/Lynn-zy/antigravity-rail)** — Zero-dependency agent guardrails pairing dynamic `AGENTS.md` rules, fail-open hooks, and an Aux Pane panel for chunked writes (300/500/700 presets), opening & progress replies with file links, and user-language tool summaries. `Cross-Platform · Aux Pane Sidecar + Hooks + Rules`
 - 🟢 **[outfold](https://github.com/pohorg43/outfold)** — Zero-dependency Node.js ESM tool-output compressor for Antigravity, OpenCode, Pi, and Claude Code: structurally compacts CLI, log, and MCP outputs in reversible `lossless` or `smart` modes with file-I/O immutability and optional RTK cascade. `Cross-Platform · Hooks + CLI`
 - 🟢 **[TokenOps](https://github.com/theagentplane/tokenops/tree/main/integrations/antigravity)** ([Repo](https://github.com/theagentplane/tokenops)) — Local doctor that reads agy, App and IDE transcripts to name the prompts that cost the most, why, and what to change, with no model call; opt-in saver hooks add a resume guard after cache-expiring breaks and a spend cap. `Cross-Platform · Hooks + Skills`
+- 🟢 **[memhole](https://github.com/nanafy/memhole)** — Local SQLite memory plugin (`Apache-2.0`) sharing raw dated chats across Antigravity (`agy`), Claude Code, Codex, Hermes, pi, and opencode via local EmbeddingGemma + FTS5 search (97.4% LongMemEval-S), zero API keys. `Cross-Platform · MCP + Hooks + Skills + Statusline`
 
 ### Spec-Driven Workflows, Swarm & Deep Research
 
@@ -231,6 +235,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Code Atlas](https://github.com/gurodino/code-atlas)** — Zero-dependency `Apache-2.0` codebase intelligence plugin generating interactive `<agent-embed>` HTML5 dependency graphs, PageRank hubs, Tarjan cycle checks, reverse-BFS PR blast-radius radars, slide code tours, and `A+`–`F` architecture scorecards. `Skills + Subagent + CLI`
 - 🟢 **[APT (Antigravity Project Threads)](https://github.com/agy-plugins/APT)** — Zero-dependency MIT parallel workspace for Antigravity 2.0 Desktop: a Coordinator dispatches isolated Git worktree, read-only, and review threads across Antigravity, Codex CLI, and Claude Code with Pending Decisions, inline preview, and layered memory. `Aux Pane Sidecar + MCP + Hooks + Skill`
 - 🟢 **[FoxSwarm](https://github.com/YanisYK/foxswarm)** — MIT adaptive multi-agent swarm plugin for Antigravity: reframes prompts, scales 2 to 50+ parallel specialists with a 0-token preflight and 3-judge Jury, and adds a live 4-tab Aux Pane Sidecar and MCP App monitor. `Cross-Platform · Aux Pane Sidecar + MCP App + Skill`
+- 🟢 **[CrewBee](https://github.com/CrewBeeLab/CrewBee/tree/main/integrations/antigravity)** — MIT Agent Team definition and task execution toolkit compiling reusable 4-file Team assets into native Antigravity plugin bundles (Leader, read-only investigators, and independent reviewer). `Subagents + Skills + Rules`
 
 ### Cloud, SRE & Personal Agent Assistants
 
@@ -286,6 +291,9 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Clyde Ad Toolkit](https://github.com/sands321/clyde-ad-toolkit)** — MIT Antigravity plugin and 3 skills connecting hosted Apify MCP servers to turn public video ads into storyboard contact sheets and audit landing pages for CTA visibility, tracking pixels, and runtime errors (pay-per-event on Apify). `MCP + Skills`
 - 🔵 **[Gainflow](https://github.com/gainflow-ai/gainflow-plugin)** — MIT plugin connecting the hosted Gainflow OAuth MCP server (commercial, free monthly credits) with 8 skills to read public pages and PDFs as Markdown or JSON, look up logos, colors and fonts, export a DESIGN.md, and watch pages for changes. `MCP + Skills`
 - 🟢 **[stick-it](https://github.com/byvasu/stick-it)** — MIT dual 2D + Three.js/Rapier3D stick-figure animation engine turning prompts into MP4s, GIFs, posters, and SRT dialogue with multi-POV cameras, contact sync, Verlet cloth, and auto-ducked user audio. `Cross-Platform · Skill + CLI`
+- 🔵 **[StarVeil AI Comic Studio](https://github.com/gdfsdjj145/starveil-comic-skill)** — MIT suite of 6 comic and webtoon `SKILL.md` skills, zero-dependency CLI, and hosted Streamable HTTP MCP (`https://starveilai.com/api/mcp`) for character-locked manga, bounding-box bubble repair, 6-language typesetting, and 5s voiced anime shots (free first page). `MCP + 6 Skills + CLI`
+- 🔵 **[ImagineArt](https://github.com/imagine-art/skills)** — MIT Antigravity plugin with 7 skills connecting the hosted ImagineArt MCP over OAuth to make app icons, hero images, game sprites, store screenshots, video loops, voiceovers and sound effects; each skill quotes credits and waits for approval before generating. `MCP + Skills`
+- 🔵 **[playsector](https://github.com/natanr123/playsector)** — MIT plugin and `SKILL.md` for named Playwright sessions that stay signed in: one isolated Chrome profile per account, several accounts at once over loopback CDP, sign-ins done by the person in a window without a debugging port, and storage-state export. `Cross-Platform · Skill + CLI`
 
 ---
 
@@ -303,7 +311,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Verre](https://github.com/EveningStudy/verre)** — Open-source (`MIT`) ~14 MB Rust + Tauri 2 desktop and headless web ACP client driving `agy acp` alongside Claude Code and Codex with read-only Antigravity SQLite history search, zero prompt/MCP injection, raw JSON wire logs, and LAN/Tailscale mobile approvals. `macOS · Windows · Linux · Web`
 - 🔵 **[Agent Remote](https://github.com/PrySky-Labs/agent-remote)** — Open-source (MIT) Antigravity 2.0 plugin, MCP server, and hook bridge for 15s camera QR pairing (no messenger or signup), lock-screen sound alerts behind `Win+L`, voice replies, and zero-knowledge `AES-256-GCM` E2EE. `macOS · Windows · Linux · Plugin + MCP + Hooks`
 - 🔵 **[Antigravity Remote](https://github.com/loginov-kirill/antigravity-remote)** — Open-source (MIT) native SwiftUI iOS, Apple Watch & macOS Dynamic Island HUD companion for Antigravity Desktop/IDE: real-time SSE agent streaming, 1-tap tool approvals, Home Screen widgets, Live Previews proxy, and QR tunnel pairing. `macOS · iOS · watchOS · HUD + Gateway`
-- 🟡 **[HachiNeo](https://github.com/chenshi723/hachineo)** — Closed-source freeware pure-native 144Hz Android AI coding workstation running unmodified official `agy` CLI and Gemini with 329 no-root Termux packages, Android 16+ native Work Island, and optional Shizuku `priv`. `Android · Native GUI + Termux`
+- 🟡 **[HachiNeo](https://github.com/chenshi723/hachineo)** — Open-source (`AGPL-3.0`) pure-native 144Hz Android AI coding workstation running unmodified official `agy` CLI and Gemini with 329 no-root Termux packages, Android 16+ native Work Island, and optional Shizuku `priv`. `Android · Native GUI + Termux`
 
 ### Outbound Worker Delegation & Harness Migration
 
@@ -317,6 +325,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat)** — Zero-dependency MIT multi-agent workflow & `stdio` MCP server bridging local Claude Code, OpenAI Codex, GitHub Copilot CLI, Gemini CLI, Ollama & API keys (OpenRouter, DeepSeek, Groq) for read-only cross-review & comparison. `MCP + Skill + Rules`
 - 🟢 **[Claude Code Compatibility (`antigravity-cc-compat`)](https://github.com/hokanosekai/antigravity-cc-compat)** — Automatically discovers and injects Claude Code project instructions (`CLAUDE.md`, `CLAUDE.local.md`, `.claude/CLAUDE.md`, and path-gated `.claude/rules/` Markdown files) into Antigravity sessions via native lifecycle hooks. `Cross-Platform · Hooks + Skill + Rules`
 - 🟢 **[Codeck (`codeck`)](https://codeck.isdou.dev/)** ([Repo](https://github.com/isdou/codeck)) — Codex-first multi-model orchestration & context handoff MCP server + skill for explicitly delegating tasks to Gemini, Claude, Kimi, Grok & Antigravity with a local SQLite archive and resumable runs. `Cross-Platform · MCP + Skill + CLI`
+- 🟢 **[Codex Pair (`codex-pair`)](https://github.com/kks2385/antigravity-codex-pair)** — Zero-dependency bidirectional bridge between Antigravity and local OpenAI Codex (`app-server`) with a `Codex Live` sidecar, isolated Git drafts, code review, Desktop deep links, and a bilingual MCP App console. `Aux Pane Sidecar + MCP App + Skills + Rules`
 
 ### ACP / MCP Servers & External Harness Providers
 
@@ -342,6 +351,9 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[PackOpt Remote MCP](https://github.com/bittee/packopt-mcp)** — Zero-auth Streamable HTTP MCP server (`https://packopt.xyz/mcp`, 8 tools, Official Registry `xyz.packopt/packopt`) for 3D bin packing, 2027 UPS/FedEx DIM-weight quotes, pallet Ti-Hi, Zebra ZPL slips, and EU PPWR Art. 24 empty-space audits. `Remote MCP`
 - 🔵 **[GiftAnalyzer](https://github.com/theguysaccount/giftanalyzer-mcp)** — MIT plugin, `SKILL.md`, and Streamable HTTP MCP (`https://giftanalyzer.com/mcp`, 8 tools) analyzing public social profiles to curate real gifts across eBay, Etsy, Amazon, and Open Library (5 free + 3 paid AI tools via Stripe $9+ or Base USDC). `Remote MCP + Skill + x402`
 - 🔵 **[QUARE](https://github.com/miguelangelxramirez/quare-mcp/tree/main/antigravity)** ([Repo](https://github.com/miguelangelxramirez/quare-mcp)) — MIT plugin (`antigravity/`) with a local `stdio` MCP config and `/quare` skill to circle UI bugs inside your iOS app on iPhone or Simulator, hand them to `agy`, and compare before/after; requires the paid closed-source QUARE Mac app (14-day trial, opt-out telemetry). `macOS · MCP + Skill`
+- 🟢 **[Sophon MCP (`sophon-pdf-audit`)](https://github.com/Sophon-LLC/sophon-mcp)** — Zero-dependency `MIT` plugin (`plugin.json`), `SKILL.md` (`pdf-redaction-audit`), and read-only local `stdio`/HTTP MCP (`v1.0.7` Official MCP Registry) auditing PDFs offline for fake redactions, DocInfo/XMP metadata & `%%EOF` leaks with SARIF 2.1.0 output. `Local MCP + Skill`
+- 🔵 **[MartLLM](https://martllm.com/docs/mcp)** ([Repo](https://github.com/AL-Global-Org/martllm)) — MIT-licensed remote MCP server and `SKILL.md` for image, video, music and speech models, where `quote` prices a call first and `max_cost` refuses one over budget. Prepaid, no free tier. `Remote MCP + Skill + Paid`
+- 🔵 **[XO English MCP (`xoenglish-mcp`)](https://www.xoenglish.com/)** ([Repo](https://github.com/xoenglish/xoenglish-mcp)) — Zero-dependency `MIT` `stdio` MCP (`npx -y xoenglish-mcp`, Official Registry) & Antigravity `SKILL.md` searching 4.84M timestamped TV, film, TED & book lines with 4-register ratios and slot matching. `Cross-Platform · MCP + Skill`
 
 ---
 
@@ -444,6 +456,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Skill Forge](https://github.com/gurodino/skill-forge)** — Zero-dependency `Apache-2.0` toolkit converting `.claude` and `.cursor` configs into v1 Antigravity plugins, auto-splitting `>24KB` `SKILL.md` files into `references/`, auditing `20,000`-token eviction budgets, and running `--strict` spec lints. `Plugin Converter + Linter + Skills`
 - 🟢 **[Antigravity Skills Chronicle](https://github.com/Zaious/Antigravity-Skills-Chronicle)** — Visual dashboard extension for browsing and managing agent skills, workflows, and rules. `Skill Manager UI`
 - 🟢 **[AI Agent Skills (`simota`)](https://github.com/simota/agent-skills)** — MIT-licensed collection of 90 specialist AI agents, 49 orchestration recipes, and 11 `SKILL.md` packs across engineering, security, FinOps, design, testing, and observability for `agy` CLI, Claude Code, and Codex. `90 Agents + 11 Skill Packs`
+- 🟢 **[antigravity-workflows](https://github.com/shinpr/antigravity-workflows)** — Antigravity CLI plugin with 18 recipes for software development. Separate agents implement and review changes. The main agent decides which findings need a fix and which would just add unnecessary code. `Subagents + Skills`
 - 🟢 **[Antigravity Skills (`rmyndharis`)](https://github.com/rmyndharis/antigravity-skills)** — Large community-curated library of Agent Skills for Google Antigravity across full-stack engineering domains. `Skill Library`
 - 🟢 **[Sample Google Antigravity Skills (`rominirani`)](https://github.com/rominirani/antigravity-skills)** — Clean reference examples for authoring modular `SKILL.md` bundles in Antigravity. `Reference Examples`
 - 🔴 **[Antigravity Skills Engine](https://github.com/buiquangvu235/antigravity-skills-engine)** — Structured multi-track skill collection for autonomous software engineering workflows. `Skill Suite`
@@ -454,6 +467,9 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[COG Second Brain](https://github.com/huytieu/COG-second-brain)** — MIT Obsidian second brain with 49 `SKILL.md` skills and 10 agents in `.agents/skills/` plus `.agents/rules/cog.md`, covering braindumps, meeting notes, a people CRM, and an opt-in closed-loop verification harness, stored as Markdown in Git. `49 Skills + 10 Agents`
 - 🟢 **[unslop](https://github.com/seira-14/unslop)** — One anti-slop `SKILL.md` suite for human prose, UI craft, code discipline and honest reasoning, with a dependency-free audit CLI, English and Indonesian prose profiles, and an Antigravity install script. `SKILL.md + Audit CLI`
 - 🟢 **[UI Audit Board (`ui-audit-board`)](https://audit.isdou.dev/)** ([Repo](https://github.com/isdou/ui-audit-board)) — Zero-dependency Python 3 offline HTML canvas & Agent Skill for screenshot-based AI UI audits, 4-column design diffs, pin annotations, JSON feedback export, and post-fix screenshot verification gates. `Cross-Platform · SKILL.md + Offline HTML`
+- 🟢 **[Haqi](https://github.com/Aono255/agy-haqi)** — Zero-dependency Python 3 anti-sycophancy plugin with persistent Spinosaurus mode, one-shot `hiss`/`spino`/`老吴`/`内个` triggers, and a zero-history blind-critic subagent for architecture and design reviews. `Cross-Platform · Hook + Rule + Skill`
+- 🟢 **[Wondel.ai Skills](https://github.com/wondelai/skills)** — Ten MIT-licensed plugins with 67 skills that apply methods from well-known business, design and engineering books to your own product. No scripts, hooks or MCP servers. `Cross-Platform · 10 Plugins + 67 Skills`
+- 🟢 **[Antigravity Skill Manager](https://github.com/Tom1-4/antigravity-skill-manager)** — Zero-dependency Node.js MCP App plugin for toggling user `SKILL.md` `disable-model-invocation` switches, deduplicating symlink/junction mounts, cleaning broken links, and previewing skill files with light/dark theme sync. `Cross-Platform · MCP App`
 
 ---
 
@@ -486,7 +502,8 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟡 **[Antigravity Themes](https://github.com/materialwebunofficial/antigravity-themes)** — Custom UI color themes for the Antigravity Desktop app. `Themes`
 - 🔵 **[Antigravity Isdou Theme (`isdou`)](https://theme.isdou.dev/?ref=awesome)** ([Repo](https://github.com/isdou/antigravity-isdou-theme)) — Zero-patch runtime CDP UI overhaul for Antigravity Desktop (`macOS` / `Windows` / `Linux`) with light/dark themes, Simplified Chinese localization, dual 5h/weekly quota HUD, UI asset library, and skill token auditor. `Theme + zh-CN + HUD`
 - 🟢 **[Antigravity Spacetime](https://github.com/dellanio/antigravity-spacetime)** — Dark animated cosmic theme: curved cyan-to-violet spacetime funnel, vortices, glowing particles and drifting asteroids as animated SVG wallpapers for Home and Chat, with reduced-motion support. `Theme Plugin · MIT`
-- 🟢 **[Clyde Antigravity Themes](https://clydetools.com/antigravity-themes/?ref=awesome-agy)** ([Repo](https://github.com/sands321/clyde-antigravity-themes)) — Four MIT-licensed native WCAG AA themes (Warm Paper Day/Night, Kyoto Rain, Abyssal Biolume) with CSS-animated SVG Home, Chat, and chatColumn wallpapers for Antigravity v2.42+ and CLI v1.6.1+, plus an optional paid Pro pack. `Theme Plugin · MIT`
+- 🟢 **[Clyde Antigravity Themes](https://clydetools.com/antigravity-themes/?ref=awesome-agy)** ([Repo](https://github.com/sands321/clyde-antigravity-themes)) — Eleven 100% free MIT native WCAG AA themes across 8 worlds (Warm Paper, Kyoto Rain, Abyssal Biolume, Winter Snowfall, Floating Greenhouse, Matcha Ink, Sunken Ember, Rose Parchment) with 33 pure-CSS animated SVG layers and 11 CLI schemes. `Theme Plugin · MIT`
+- 🟢 **[AGY Shachi Noir Themes](https://github.com/Blacstar7/agy-shachi-noir-themes)** — Ten native WCAG AA themes (9 Dark + 1 Light) inspired by dark wuxia, sumi-e ink wash, blade foundries, and snowy manors, with 1600×900 animated WebP Home wallpapers, side-flank Chat backdrops, and feathered chatColumn SVGs. `Theme Plugin · MIT`
 
 ### Language Packs & RTL Layout
 
@@ -509,6 +526,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 
 - 🔵 **[Agy Tracker](https://agytracker.com/)** — Login-free multilingual (`EN` / `zh` / `JA` / `KO`) web tracker monitoring Google Antigravity & Gemini global quota resets (with an activity heatmap and reset history) alongside categorized official updates across `IDE, CLI & SDK`, model releases, quota tiers, and incidents. `Web Tracker`
 - 🔵 **[Antigravity Resets](https://antigravity-resets.com/)** ([Repo](https://github.com/alexj11324/Antigravity-resets)) — Login-free multilingual (`EN` / `zh-CN` / `zh-TW` / `JA` / `KO`) tracker of Google Antigravity global quota resets with reset history, browser, Telegram and email alerts, a keyless JSON API and an MCP server. `Web Tracker`
+- 🔵 **[GeminiReset](https://www.geminireset.net/)** — Hosted tracker of public Antigravity quota-reset announcements: 19 verified resets, each linked to its original post, with a free keyless JSON API, RSS, iCal and a read-only remote MCP server (`/mcp`). `Web tracker · Remote MCP`
 - 🟢 **[Awesome Antigravity (`MichaelZelbel`)](https://github.com/MichaelZelbel/awesome-antigravity)** — Community-curated English reference list covering Antigravity skills, CLI troubleshooting guides, prompt patterns, and multi-agent setups. `Curated List`
 - 🟢 **[VibeFriends Antigravity Handbook](https://vibefriends.com/learn/antigravity)** — Progressive Chinese handbook for Google Antigravity App 2.0, IDE extensions, and `agy` CLI featuring verified local macOS TUI screenshots, login and region troubleshooting, and raw Markdown endpoints for agents. `Chinese Handbook`
 

@@ -149,6 +149,7 @@
 - 🟢 **[Context Dock](https://github.com/gjellerup1857/antigravity-context-dock)** — 零依赖本地对话健康监控 MCP App，直读 `transcript.jsonl` 计算五维健康分，提供自定义色盘轮次热力条、0-Token 提醒 Hook、膨胀元凶定位与一键 `target:new` 智能交接（`/handoff`）。`Cross-Platform · MCP App + Skills + Hooks`
 - 🟢 **[Antigravity Token Autopsy](https://github.com/tbpfs/antigravity-token-autopsy)** — 零依赖纯离线 Python MCP App 与诊断技能，审计本地日志中四大周配额消耗元凶与 Effort Tier 占比，并生成脱敏版一键 Smart Handoff 交接提示词。`Cross-Platform · MCP App + Skill`
 - 🟢 **[AGY Relay](https://github.com/QuasarForge-boy/agy-relay)** — 零依赖原生 MCP App（`aux_pane`/`global`）与 CLI，提供五类 KV-Cache 破冰归因、三层耗时瀑布图、20K 自定义预算与 64 字符 MCP 命名审计，以及 0-LLM 脱敏 `target:new` 一键交接。 `Cross-Platform · MCP App + CLI`
+- 🟢 **[Token Maxxing](https://github.com/ghostLLC/token-maxxing)** — 本地优先 MCP App 看板：零 Token 追踪 Antigravity、Codex、Claude Code 与 Kimi 实时额度，提供日/周/月三态热力图、厂商聚合费用环图及可选额度感知 CLI 派单技能。`Cross-Platform · MCP App + Skill`
 
 ### 辅助栏遥测面板与本地用量账本
 
@@ -310,7 +311,7 @@
 - 🔵 **[Verre](https://github.com/EveningStudy/verre)** — `MIT` 开源约 14 MB 原生 Rust 桌面与网页 ACP 客户端，直连 `agy acp` 与 Claude Code、Codex，支持只读检索本地历史、零提示词注入、原始 JSON 日志核验及局域网/Tailscale 手机审批。 `macOS · Windows · Linux · Web`
 - 🔵 **[Agent Remote](https://github.com/PrySky-Labs/agent-remote)** — 开源（MIT，零依赖）Antigravity 2.0 原生插件、MCP 服务与生命周期 Hook 桥接器：15 秒相机扫码直连（免聊天软件与注册），支持 `Win+L` 锁屏声音提醒、免提语音回复与零知识 `AES-256-GCM` 端到端加密。`macOS · Windows · Linux · Plugin + MCP + Hooks`
 - 🔵 **[Antigravity Remote](https://github.com/loginov-kirill/antigravity-remote)** — 开源（MIT）原生 SwiftUI iOS、Apple Watch 与 macOS 灵动岛 HUD 移动伴侣：支持 SSE 实时智能体流、一键工具审批、桌面小组件、本地端口预览代理与扫码加密隧道直连。`macOS · iOS · watchOS · HUD + Gateway`
-- 🟡 **[HachiNeo](https://github.com/chenshi723/hachineo)** — 免费闭源纯原生 144Hz 安卓本地 AI 编程工作站，免 Root 运行官方原版 `agy` CLI 与 Gemini，自带 329 个 Termux 工具包、Android 16+ 原生工作岛与可选 Shizuku。`Android · Native GUI + Termux`
+- 🟡 **[HachiNeo](https://github.com/chenshi723/hachineo)** — `AGPL-3.0` 开源纯原生 144Hz 安卓本地 AI 编程工作站，免 Root 运行官方原版 `agy` CLI 与 Gemini，自带 329 个 Termux 工具包、Android 16+ 原生工作岛与可选 Shizuku。`Android · Native GUI + Termux`
 
 ### 外部编码智能体派单与配置迁移
 
@@ -350,6 +351,7 @@
 - 🔵 **[GiftAnalyzer](https://github.com/theguysaccount/giftanalyzer-mcp)** — MIT 插件、`SKILL.md` 与远程 MCP（`https://giftanalyzer.com/mcp`，8 工具）：分析社交主页，从 eBay/Etsy/Amazon/Open Library 精选礼物（5 免费 + 3 付费 AI，Stripe $9+ 或 USDC）。`Remote MCP + Skill + x402`
 - 🔵 **[QUARE](https://github.com/miguelangelxramirez/quare-mcp/tree/main/antigravity)**（[源码仓库](https://github.com/miguelangelxramirez/quare-mcp)） — MIT 插件（位于 `antigravity/`）：在真机或模拟器中圈选 iOS 应用界面问题，经本地 `stdio` MCP 与 `/quare` 技能交由 `agy` 修复并对比前后效果；需配合付费闭源 QUARE Mac 应用（14 天试用，匿名统计可关闭）。`macOS · MCP + Skill`
 - 🟢 **[Sophon MCP（`sophon-pdf-audit`）](https://github.com/Sophon-LLC/sophon-mcp)** — 零依赖 `MIT` 插件、`SKILL.md` 与本地只读 MCP（官方注册 `v1.0.7`），零上传离线审计 PDF 伪涂黑漏字、DocInfo/XMP 元数据与 `%%EOF` 增量历史，支持 SARIF 2.1.0 输出。`本地 MCP + Skill`
+- 🔵 **[MartLLM](https://martllm.com/docs/mcp)** （[源码仓库](https://github.com/AL-Global-Org/martllm)） — MIT 许可的远程 MCP 与 `SKILL.md`：图像、视频、音乐与语音模型，`quote` 先报价，`max_cost` 拒绝超预算调用。预付费，无免费额度。`Remote MCP + Skill + Paid`
 - 🔵 **[XO English MCP（`xoenglish-mcp`）](https://www.xoenglish.com/)**（[源码仓库](https://github.com/xoenglish/xoenglish-mcp)） — 零依赖 `MIT` 本地 `stdio` MCP（`npx -y xoenglish-mcp`，官方注册）与 `SKILL.md` 技能，免 Key 检索 484 万句影视、TED 与名著语料，支持四维语域对比与代词槽位匹配。`跨平台 · MCP + Skill`
 
 ---
@@ -453,6 +455,7 @@
 - 🟢 **[Skill Forge](https://github.com/gurodino/skill-forge)** — 零依赖 `Apache-2.0` 插件转换与开发套件，将 `.claude` 与 `.cursor` 配置转为 v1 原生插件，支持超 `24KB` 技能自动拆分、`20,000` Token 淘汰预算诊断与严格规范校验。`Plugin Converter + Linter + Skills`
 - 🟢 **[Antigravity Skills Chronicle](https://github.com/Zaious/Antigravity-Skills-Chronicle)** — 用于可视化浏览、启用与管理本地 Agent Skills、Workflows 和 Rules 的面板扩展。`Skill Manager UI`
 - 🟢 **[AI Agent Skills (`simota`)](https://github.com/simota/agent-skills)** — 基于 MIT 开源的 90 位专业子代理、49 套编排配方与 11 大领域 `SKILL.md` 技能包（覆盖研发、安全、FinOps、设计、测试与可观测性），兼容 `agy` CLI、Claude Code 与 Codex。`90 Agents + 11 Skill Packs`
+- 🟢 **[antigravity-workflows](https://github.com/shinpr/antigravity-workflows)** — 包含 18 个软件开发工作流的 Antigravity CLI 插件。不同的代理分别负责实现和代码审查，主代理判断哪些问题需要修复，哪些建议只会增加不必要的代码。 `Subagents + Skills`
 - 🟢 **[Antigravity Skills (`rmyndharis`)](https://github.com/rmyndharis/antigravity-skills)** — 社区精选的 Google Antigravity 综合技能库，覆盖前后端架构、测试、安全与运维全栈场景。`Skill Library`
 - 🟢 **[Sample Google Antigravity Skills (`rominirani`)](https://github.com/rominirani/antigravity-skills)** — 结构清晰的官方风格 `SKILL.md` 示例集合，适合作为编写自定义技能的入门模板。`Reference Examples`
 - 🔴 **[Antigravity Skills Engine](https://github.com/buiquangvu235/antigravity-skills-engine)** — 按专业工程赛道模块化组织的自主软件工程智能体技能集合。`Skill Suite`
@@ -465,6 +468,7 @@
 - 🟢 **[UI Audit Board (`ui-audit-board`)](https://audit.isdou.dev/)**（[源码仓库](https://github.com/isdou/ui-audit-board)） — 零依赖 Python 3 离线交互审阅画布与 Agent Skill，支持截图打点标号、修前/参照/方案/修后四维对照、JSON 决策回传与实拍验收门禁。`Cross-Platform · SKILL.md + Offline HTML`
 - 🟢 **[Haqi](https://github.com/Aono255/agy-haqi)** — 零依赖 Python 3 反顺从插件，支持跨会话常驻「棘背龙形态」、句首 `老吴`/`内个`/`hiss`/`spino` 单次触发与去偏匿名盲审子代理，专用于架构与主观设计方案评审。`Cross-Platform · Hook + Rule + Skill`
 - 🟢 **[Wondel.ai Skills](https://github.com/wondelai/skills)** — 10 个 MIT 开源插件，共 67 个 `SKILL.md` 技能，把知名商业、设计和工程书籍的方法用到你自己的产品上；不含脚本、Hook 或 MCP 服务器。`跨平台 · 10 Plugins + 67 Skills`
+- 🟢 **[Antigravity Skill Manager](https://github.com/Tom1-4/antigravity-skill-manager)** — 零依赖 Node.js MCP App 插件，支持逐个切换用户 `SKILL.md` 的 `disable-model-invocation` 开关、自动去重符号链接与目录联接、检测并清理失效链接及预览正文，自动跟随亮/暗主题。`跨平台 · MCP App`
 
 ---
 

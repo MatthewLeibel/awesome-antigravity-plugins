@@ -352,6 +352,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[QUARE](https://github.com/miguelangelxramirez/quare-mcp/tree/main/antigravity)** ([Repo](https://github.com/miguelangelxramirez/quare-mcp)) — MIT plugin (`antigravity/`) with a local `stdio` MCP config and `/quare` skill to circle UI bugs inside your iOS app on iPhone or Simulator, hand them to `agy`, and compare before/after; requires the paid closed-source QUARE Mac app (14-day trial, opt-out telemetry). `macOS · MCP + Skill`
 - 🟢 **[Sophon MCP (`sophon-pdf-audit`)](https://github.com/Sophon-LLC/sophon-mcp)** — Zero-dependency `MIT` plugin (`plugin.json`), `SKILL.md` (`pdf-redaction-audit`), and read-only local `stdio`/HTTP MCP (`v1.0.7` Official MCP Registry) auditing PDFs offline for fake redactions, DocInfo/XMP metadata & `%%EOF` leaks with SARIF 2.1.0 output. `Local MCP + Skill`
 - 🔵 **[MartLLM](https://martllm.com/docs/mcp)** ([Repo](https://github.com/AL-Global-Org/martllm)) — MIT-licensed remote MCP server and `SKILL.md` for image, video, music and speech models, where `quote` prices a call first and `max_cost` refuses one over budget. Prepaid, no free tier. `Remote MCP + Skill + Paid`
+- 🔵 **[XO English MCP (`xoenglish-mcp`)](https://www.xoenglish.com/)** ([Repo](https://github.com/xoenglish/xoenglish-mcp)) — Zero-dependency `MIT` `stdio` MCP (`npx -y xoenglish-mcp`, Official Registry) & Antigravity `SKILL.md` searching 4.84M timestamped TV, film, TED & book lines with 4-register ratios and slot matching. `Cross-Platform · MCP + Skill`
 
 ---
 

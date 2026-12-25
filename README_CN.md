@@ -505,6 +505,7 @@
 - 🟢 **[Antigravity Spacetime](https://github.com/dellanio/antigravity-spacetime)** — 深色动态宇宙主题：弯曲的青蓝至紫罗兰色时空漏斗、漩涡、发光粒子与漂移小行星，以动态 SVG 壁纸形式用于 Home 与 Chat，支持减少动态效果。 `Theme Plugin · MIT`
 - 🟢 **[Clyde Antigravity Themes](https://clydetools.com/antigravity-themes/?ref=awesome-agy)**（[源码仓库](https://github.com/sands321/clyde-antigravity-themes)） — 11 套 100% 免费 MIT 原生 WCAG AA 主题（8 视觉世界：暖纸昼夜、京都雨夜、深海荧光、冬日初雪、像素浮空温室、抹茶水墨、金缮余烬、玫瑰羊皮纸），含 33 枚纯 CSS 动态 SVG 壁纸与 11 套 CLI 方案，适配 Antigravity v2.42+。`Theme Plugin · MIT`
 - 🟢 **[AGY Shachi Noir Themes](https://github.com/Blacstar7/agy-shachi-noir-themes)** — 10 套暗黑武侠与水墨原生 WCAG AA 主题（9 套深色 + 1 套寒雪红梅浅色），涵盖杀气塔、戏梦山庄、庞镇、紫藤云廊、万刃古炉、正道大营等，含 1600×900 动态 WebP 首页壁纸与羽化 chatColumn SVG。`Theme Plugin · MIT`
+- 🟢 **[Gemini Starlight](https://github.com/Wings-030/Antigravity-Gemini-Theme)** — 深浅双色 WCAG AA 星空水彩主题（`CC-BY-NC-SA-4.0`），搭配零注入 60fps Tauri 高清 Q 版双子座猫猫与纯矢量星灵悬浮层（Windows）、AI Hooks 状态联动、双语内置控制中心，并支持一键切回跨平台纯静态 Lite 动态 SVG 模式。`Theme + Sidecar + Hooks`
 
 ### 多语言本地化与 RTL 排版
 

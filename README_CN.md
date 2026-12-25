@@ -453,6 +453,7 @@
 - 🟢 **[Skill Forge](https://github.com/gurodino/skill-forge)** — 零依赖 `Apache-2.0` 插件转换与开发套件，将 `.claude` 与 `.cursor` 配置转为 v1 原生插件，支持超 `24KB` 技能自动拆分、`20,000` Token 淘汰预算诊断与严格规范校验。`Plugin Converter + Linter + Skills`
 - 🟢 **[Antigravity Skills Chronicle](https://github.com/Zaious/Antigravity-Skills-Chronicle)** — 用于可视化浏览、启用与管理本地 Agent Skills、Workflows 和 Rules 的面板扩展。`Skill Manager UI`
 - 🟢 **[AI Agent Skills (`simota`)](https://github.com/simota/agent-skills)** — 基于 MIT 开源的 90 位专业子代理、49 套编排配方与 11 大领域 `SKILL.md` 技能包（覆盖研发、安全、FinOps、设计、测试与可观测性），兼容 `agy` CLI、Claude Code 与 Codex。`90 Agents + 11 Skill Packs`
+- 🟢 **[antigravity-workflows](https://github.com/shinpr/antigravity-workflows)** — 包含 18 个软件开发工作流的 Antigravity CLI 插件。不同的代理分别负责实现和代码审查，主代理判断哪些问题需要修复，哪些建议只会增加不必要的代码。 `Subagents + Skills`
 - 🟢 **[Antigravity Skills (`rmyndharis`)](https://github.com/rmyndharis/antigravity-skills)** — 社区精选的 Google Antigravity 综合技能库，覆盖前后端架构、测试、安全与运维全栈场景。`Skill Library`
 - 🟢 **[Sample Google Antigravity Skills (`rominirani`)](https://github.com/rominirani/antigravity-skills)** — 结构清晰的官方风格 `SKILL.md` 示例集合，适合作为编写自定义技能的入门模板。`Reference Examples`
 - 🔴 **[Antigravity Skills Engine](https://github.com/buiquangvu235/antigravity-skills-engine)** — 按专业工程赛道模块化组织的自主软件工程智能体技能集合。`Skill Suite`
